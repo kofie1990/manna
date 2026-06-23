@@ -1,0 +1,186 @@
+Breakfast
+American Breakfast
+(Cereals/Porridge, Eggs, Bakery Basket, Sausages, Baked Beans, Pancakes, Potatoes, Waffles, Back Bacon, Fresh Fruits, Coffee/Tea or Juice)
+English Breakfast
+(Cereals/Beverage, Eggs, Toast, Sausages, Back Bacon, Baked Beans, Potatoes, Coffee/Tea or Juice )
+GH: 200.00
+GHc 150.00
+Continental Breakfast
+(Cereals/Beverage, Bakery Basket, Sausages, Pancakes, Waffles, Fresh Fruits, Coffee/Tea or Juice)
+GHc 120.00
+
+BEVERAGES & PORRIDGE (Extras)
+Tom Brown
+Oatmeal
+Rice Porridge
+Milo
+Coffee
+Tea
+GHc 30.00
+GHc 30.00
+GH 30.00
+GHc 20.00
+GHc 10.00
+GHc 10.00
+EGG DISHES (Extras)
+Scrambled Eggs
+Sunny side up
+Spanish Omelette
+Plain Omelette
+Pancakes
+GHc 20.00
+GHc 20.00
+GHc 30.00
+GHc 20.00
+GHc 50.00
+
+
+Comfort Bites
+Burgers
+House Burger
+(Beef. Onions, Pickles, Lettuce, Tomato, Ketchup, Mayonnaise, French Fries)
+GH¢ 150
+Manna Burger
+(Beef, Egg, Bacon, Cheese, Onion, Lettuce, Tomato, Ketchup, Mayonnaise, French Fries)
+GHC 100
+Santa Fe Burger
+(Chicken Breast, Lettuce, Tomatoes, Onion, Cucumber, BBQ Sauce, Ketchup, Mayonnaise, French Fries)
+GHc 130
+Veggie Burger
+(Cheese, Onions, Tomatoes, Cucumber, Ketchup, Mayonnaise, French Fries)
+GHc 100
+SHAWARMA
+Beef Shawarma
+(Beef, Carrot, Onion, Green Pepper, Garlic, Mayonnaise, Black Pepper)
+Mixed Shawarma
+(Chicken Breast, Beef, Carrot, Onion, Green Pepper, Garlic, Mayonnaise, Black Pepper)
+Chicken Shawarma
+Chicken Breast, Carrot, Onion, Green Pepper, Garlic, Mayonnaise, Black Pepper)
+Manna Fish Wrap
+(Grouper, Jollof, Kelewele, Carrot, Black Pepper, Spring Onion, Cabbage, Mayonnaise, Garlic)
+GH: 80.00
+GHc 100.00
+GH 80.00
+GHc 120.00
+PASTAS
+Spaghetti Bolognese
+(Beef, Onion, Carrot, Pepper, Permasan Cheese)
+Assorted Spaghetti
+(Chicken Breast, Beef, Carrot, Onion, Green Pepper, Powdered Pepper, Garlic, Oyster Sauce,Tomato, Spaghetti,)
+Creamy Prawns and Mushroom Spaghetti (Prawns, Cooking Cream, Mushrooms, Butter, Black Pepper, Garlic, Parmesan Cheese, White Wine)
+GH: 100.00
+GHC 100.00
+GH 250.00
+PIZZA
+Margarita
+GHc 70
+(Oregano, Fresh Basil, Mozzarella Cheese)
+Chicken Pizza
+GHc 85
+(Chicken Breast, Black Olives, Oregano, Tomato, Bell Pepper, Onion, Mozarella Cheese)
+Meat Lovers
+GHc 100
+(Chicken Breast, Beef, Sausage, Black Olives, Onion, Bell Pepper, Tomato, Oregano, Mozarella Cheese)
+Pepperoni Pizza
+GHC 150
+(Pepperoni, Mozarella Cheese, Oregano, Perpper Flakes)
+Desserts
+Ice Cream
+(Vanilla, Strawberry, Chocolate)
+Fruit Plate
+(Orange, Pineapple, Banana)
+Parfait
+(Yogurt, Fruits, Granola)
+GHc 40
+GHc 50
+GHc 80
+
+Lunch | Dinner
+SEAFOOD
+(Served with accompaniment of Choice)
+Grilled Grouper
+GHc 200.00
+Cassava Fish
+GHc 150.00
+Lobsters
+GHc 300.00
+Prawns
+GHc 250.00
+CHICKEN DISHES
+(Served with accompaniment of Choice)
+Grilled / Fried Chicken
+Chicken in Vegetable Sauce
+GHc 120.00
+GHc 130.00
+PLATTERS
+Mixed Grilled Platter (Min 6 Pers)
+GHc 500.00
+(Beef Khebab, Chicken Khebab, Chicken wings, Lamb Chops Pita Bread, Garlic Sauce)
+Seafood Boil (Min 6 Pers)
+GHc 600.00
+(Shrimps, Lobster, Crab, Crawfish, Sausage, Corn, Potatoes, Lemon )
+GRILLS
+Lamb Chops
+GHc 200.00
+(Rosemay, Garlic, Black Pepper, Bell Pepper, Oyster Sauce)
+Pork Chops
+GHc 180.00
+(Rosemay, Garlic, Black Pepper, Bell Pepper, Oyster Sauce)
+
+Ghanaian Dishes
+(Served with accompaniment of Choice)
+Grilled / Fried Tilapia
+Grilled / Fried Snapper
+GH: 160.00
+GH: 140.00
+Assorted Fried Rice (Beef, Chicken Breast, Sausage)
+GH 120.00
+Assorted Jollof
+GHc 120.00
+(Beef, Chicken Breast, Sausage)
+Assorted Noodles
+(Beef, Chicken Breast, Sausage)
+GHc 100.00
+WOK SECTION
+EXTRAS
+Plain Rice
+GHc 50.00
+Jollof
+GH¢ 60.00
+Fried Rice
+GHc 60.00
+Mashed Potato
+GHc 60.00
+Potato Sautéed
+GHc 60.00
+Yam Chips
+GHc 40.00
+Kelewele
+GHc 40.00
+French Fries
+GH 60.00
+Banku
+GHc 10.00
+
+Soups | Salads
+SOUPS
+Manna Fisherman Light Soup (Sqiuds, Red Snapper, Carrot, Tomato, Pepper)
+Chicken Light Soup (Chicken, Carrot, Tomato, Pepper)
+Pepper Soup (Goat)
+(Goat, Tomato, Ginger, Pepper)
+SALADS
+GHc 60.00
+GHc 80.00
+GHc 100.00
+Ghanaian Salad
+(Lettuce, Tomato, Baked Beans, Onions, Tuna Flakes, Eggs, Cucumber, Carrot, Vinegar, Salt)
+Chicken Ceasar Salad
+(Chicken Breast, Lettuce, Salad Dressing, Permasan Cheese, Salt, Crouton
+Mixed Salad
+Egg, Beef, Lettuce, Onions, Cucumber, Carrot, Vinegar, Tomato, Salt, Baked Beans)
+Garden Salad
+(Lettuce, Tomato, Onions, Cucumber, Carrot, Vinegar)
+GHc 80.00
+GH 100.00
+GHc 120.00
+GHc 60.00
